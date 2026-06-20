@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@variant dark (&:is(.dark, .dark *));
+
+/* ─── Dark mode (único) ───────────────────────────────────────────── */
+:root,
+.dark {
+  --bg:          #050508;
+  --bg-up:       #111118;
+  --fg:          #e4eef6;
+  --fg-muted:    rgba(228,238,246,0.55);
+  --fg-faint:    rgba(228,238,246,0.30);
+  --accent:      #22d3ee;
+  --accent-dim:  rgba(34,211,238,0.08);
+  --border:      rgba(34,211,238,0.09);
+  --grad-div:    linear-gradient(to right, rgba(34,211,238,0.18), transparent);
+  --glow-a:      rgba(34,211,238,0.09);
+  --glow-b:      rgba(34,211,238,0.04);
+}
+
+/* ─── Animations ──────────────────────────────────────────────────── */
+@keyframes glow-breathe {
+  0%, 100% { opacity: 0.5; }
+  50%       { opacity: 1;   }
+}
+
+/* ─── Base reset (inside @layer so Tailwind utilities win) ───────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scrollbar-width: none;
+  }
+
+  *::-webkit-scrollbar { display: none; }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    transition: background 0.22s ease, color 0.22s ease;
+  }
+
+  #root {
+    background: var(--bg);
+    min-height: 100svh;
+  }
+
+  ::selection {
+    background: var(--accent-dim);
+    color: var(--fg);
+  }
+}

@@ -1,0 +1,182 @@
+Create a premium developer portfolio that feels like a cinematic digital experience, not a traditional portfolio website.
+
+The website is for Marcos Vinícius, a Full Stack Developer specialized in React, .NET and PostgreSQL.
+
+The design should feel closer to an award-winning interactive experience than a freelancer portfolio.
+
+Inspirations:
+
+* Lenis.dev --- PRINPALMENTE
+
+* Vercel.com
+* Framer.com
+* Apple product pages
+* Awwwards-winning websites
+
+TECH STACK
+
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* GSAP
+* Lenis Smooth Scroll
+* Three.js / React Three Fiber where appropriate
+
+VISUAL DIRECTION
+
+* Deep black background (#050505)
+* White and ice-gray typography
+* Extremely clean
+* Sophisticated
+* Cinematic
+* Minimalist
+* Luxury technology aesthetic
+* No cyberpunk
+* No AI-looking graphics
+* No particles
+* No glowing networks
+* No futuristic clichés
+
+INTRO EXPERIENCE
+
+The website opens with a cinematic sequence.
+
+A massive black engineered object occupies the center of the screen.
+
+The object feels like a premium industrial artifact.
+
+Minimal.
+
+Elegant.
+
+Mysterious.
+
+As the user scrolls:
+
+The camera slowly rotates around the object.
+
+Different layers begin to separate.
+
+Panels slide apart.
+
+Internal structures become visible.
+
+The object unfolds like a precision-engineered machine.
+
+The experience should feel similar to a luxury product reveal.
+
+No text initially.
+
+The object itself tells the story.
+
+After the reveal, typography fades in:
+
+"Transforming ideas into software."
+
+Then:
+
+"React • .NET • PostgreSQL"
+
+SCROLL EXPERIENCE
+
+Scrolling should feel like directing a movie.
+
+Each section transitions naturally.
+
+The user should never feel like they are changing pages.
+
+The experience should feel continuous.
+
+Use:
+
+* Camera movements
+* Perspective changes
+* Layer reveals
+* Smooth transitions
+* Cinematic timing
+* Scroll-driven storytelling
+
+SECTIONS
+
+Hero
+
+Large statement:
+
+"Transforming ideas into software."
+
+Subtext:
+
+"Full Stack Developer specialized in React and .NET."
+
+Projects
+
+Each project should feel like a product showcase.
+
+Large mockups.
+
+Minimal text.
+
+Beautiful transitions.
+
+Technology Section
+
+Instead of icons.
+
+Create a visual architecture.
+
+React.
+
+.NET.
+
+PostgreSQL.
+
+APIs.
+
+Connected through elegant motion.
+
+Process Section
+
+Show how software is built.
+
+Idea.
+
+Planning.
+
+Development.
+
+Deployment.
+
+Results.
+
+Reveal each stage through scroll animations.
+
+CONTACT
+
+Minimal.
+
+Premium.
+
+Elegant.
+
+FINAL GOAL
+
+The portfolio should feel like:
+
+A product launch.
+
+A luxury technology presentation.
+
+A cinematic experience.
+
+Not a freelancer website.
+
+Not a dashboard template.
+
+Not a generic developer portfolio.
+
+The entire experience should make visitors immediately think:
+
+"This person builds premium software."
+
+Generate production-ready code with exceptional attention to animation, typography, spacing, transitions and user experience.
