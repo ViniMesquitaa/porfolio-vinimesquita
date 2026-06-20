@@ -1,15 +1,19 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
+import { Mail } from 'lucide-react'
+import { FaGithub, FaInstagram } from 'react-icons/fa'
 
 const ease = [0.16, 1, 0.3, 1] as const
 
 const ROBOT_WAVE = '/robot-wave.png'
 
-const links = [
-  { label: 'marcos.vinicius@veridiait.com.br', href: 'mailto:marcos.vinicius@veridiait.com.br' },
-  { label: 'LinkedIn', href: '#' },
-  { label: 'GitHub', href: '#' },
+type IconComponent = React.ComponentType<{ size?: number; className?: string }>
+
+const links: Array<{ label: string; href: string; Icon: IconComponent }> = [
+  { label: 'codeline.ce@gmail.com', href: 'mailto:codeline.ce@gmail.com', Icon: Mail as IconComponent },
+  { label: 'ViniMesquitaa', href: 'https://github.com/ViniMesquitaa', Icon: FaGithub as IconComponent },
+  { label: '@codeline.ce', href: 'https://www.instagram.com/codeline.ce/', Icon: FaInstagram as IconComponent },
 ]
 
 export default function Contact() {
@@ -118,7 +122,7 @@ export default function Contact() {
               onMouseEnter={e => ((e.currentTarget as HTMLAnchorElement).style.color = 'var(--accent)')}
               onMouseLeave={e => ((e.currentTarget as HTMLAnchorElement).style.color = 'var(--fg-faint)')}
             >
-              <span className="w-5 h-px flex-shrink-0" style={{ background: 'currentColor' }} />
+              <link.Icon size={15} className="flex-shrink-0" />
               {link.label}
             </a>
           ))}
@@ -136,14 +140,42 @@ export default function Contact() {
             className="text-[0.57rem] tracking-[0.22em] uppercase font-medium opacity-25"
             style={{ color: 'var(--accent)' }}
           >
-            Marcos Vinícius © 2025
+            Marcos Vinícius © 2026
           </span>
-          <span
-            className="text-[0.57rem] tracking-[0.22em] uppercase font-medium opacity-20 hidden sm:block"
-            style={{ color: 'var(--accent)' }}
-          >
-            {t('contact.footer')}
-          </span>
+          <div className="flex items-center gap-5">
+            <div className="hidden sm:flex items-center gap-4">
+              {[
+                { href: 'mailto:codeline.ce@gmail.com', Icon: Mail as IconComponent },
+                { href: 'https://github.com/ViniMesquitaa', Icon: FaGithub as IconComponent },
+                { href: 'https://www.instagram.com/codeline.ce/', Icon: FaInstagram as IconComponent },
+              ].map(({ href, Icon }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target={href.startsWith('http') ? '_blank' : undefined}
+                  rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                  className="transition-colors duration-200"
+                  style={{ color: 'var(--fg-faint)', opacity: 0.35 }}
+                  onMouseEnter={e => {
+                    (e.currentTarget as HTMLAnchorElement).style.color = 'var(--accent)'
+                    ;(e.currentTarget as HTMLAnchorElement).style.opacity = '1'
+                  }}
+                  onMouseLeave={e => {
+                    (e.currentTarget as HTMLAnchorElement).style.color = 'var(--fg-faint)'
+                    ;(e.currentTarget as HTMLAnchorElement).style.opacity = '0.35'
+                  }}
+                >
+                  <Icon size={13} />
+                </a>
+              ))}
+            </div>
+            <span
+              className="text-[0.57rem] tracking-[0.22em] uppercase font-medium opacity-20 hidden sm:block"
+              style={{ color: 'var(--accent)' }}
+            >
+              {t('contact.footer')}
+            </span>
+          </div>
         </motion.div>
 
       </div>

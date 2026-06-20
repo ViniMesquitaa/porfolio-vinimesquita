@@ -4,7 +4,7 @@ const en = {
     label: 'Full Stack Developer',
     h1: 'Building digital',
     h2: 'products that matter.',
-    desc: 'Specialized in React, .NET and PostgreSQL. I architect systems that are fast, reliable, and built to scale.',
+    desc: 'Specialized in React, .NET and PostgreSQL — I craft scalable backends, performant interfaces, and products that hold up in production.',
     cta1: 'View Work',
     cta2: 'Get in Touch',
   },
@@ -15,19 +15,19 @@ const en = {
     items: [
       {
         title: 'Studio AriBeauty',
-        desc: 'Booking platform for a beauty salon with real-time scheduling, service catalog, and a clean client experience.',
+        desc: 'Full booking platform for a beauty salon — real-time availability, service catalog, and a seamless client experience from end to end.',
         tech: ['React', 'TypeScript', 'Tailwind CSS'],
         year: '2025',
       },
       {
         title: 'Planning Study',
-        desc: 'Study planning app with Pomodoro timer, subject management, and visual progress tracking.',
+        desc: 'Study planner with Pomodoro focus timer, subject management, and visual progress tracking to keep students on track.',
         tech: ['React', 'TypeScript', 'Supabase'],
         year: '2025',
       },
       {
         title: 'PersonalizeA4',
-        desc: 'E-commerce order management API with auth, client management, analytics dashboard, and Swagger docs.',
+        desc: 'E-commerce order management API with JWT auth, client management, analytics dashboard, and full Swagger documentation.',
         tech: ['.NET', 'PostgreSQL', 'REST API'],
         year: '2025',
       },
@@ -61,7 +61,7 @@ const en = {
   contact: {
     label: 'Contact',
     h1: "Let's build",
-    h2: 'something.',
+    h2: 'something real.',
     footer: 'Full Stack Developer',
   },
 }
