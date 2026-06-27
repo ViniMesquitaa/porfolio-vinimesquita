@@ -16,6 +16,7 @@ export default function Hero({ playing = false }: Props) {
 
   useEffect(() => {
     if (playing && videoRef.current) {
+      videoRef.current.playbackRate = 1;
       videoRef.current.play().catch(() => {});
     }
   }, [playing]);
@@ -40,11 +41,17 @@ export default function Hero({ playing = false }: Props) {
       <video
         ref={videoRef}
         src="/metade-1.mp4"
+        autoPlay
         muted
         playsInline
         preload="auto"
         className="absolute inset-0 w-full h-full object-cover [object-position:80%_50%] md:[object-position:50%_50%]"
-        style={{ filter: 'contrast(1.12) saturate(1.08)', willChange: 'transform' }}
+        style={{
+          filter: 'contrast(1.12) saturate(1.08)',
+          transform: 'translateZ(0)',
+          backfaceVisibility: 'hidden',
+          willChange: 'transform',
+        }}
       />
 
       {/* Vignette radial — escurece bordas sem apagar o centro */}

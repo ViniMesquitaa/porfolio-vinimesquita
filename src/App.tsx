@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Lenis from 'lenis'
@@ -7,7 +7,6 @@ import { setLenisInstance } from './lib/lenis-instance'
 gsap.registerPlugin(ScrollTrigger)
 import { ThemeProvider } from './context/ThemeContext'
 import NoiseBg from './components/NoiseBg'
-import IntroOverlay from './components/IntroOverlay'
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
 import Projects from './components/Projects'
@@ -15,7 +14,7 @@ import Technology from './components/Technology'
 import Process from './components/Process'
 import Contact from './components/Contact'
 
-function AppInner({ playing }: { playing: boolean }) {
+function AppInner() {
   useEffect(() => {
     const lenis = new Lenis({
       duration: 1.1,
@@ -34,7 +33,7 @@ function AppInner({ playing }: { playing: boolean }) {
     <div style={{ minHeight: '100svh', position: 'relative' }}>
       <div className="relative z-10">
         <Navigation />
-        <Hero playing={playing} />
+        <Hero playing={true} />
         <Projects />
         <Technology />
         <Process />
@@ -45,13 +44,10 @@ function AppInner({ playing }: { playing: boolean }) {
 }
 
 export default function App() {
-  const [introComplete, setIntroComplete] = useState(false)
-
   return (
     <ThemeProvider>
       <NoiseBg />
-      {!introComplete && <IntroOverlay onComplete={() => setIntroComplete(true)} />}
-      <AppInner playing={introComplete} />
+      <AppInner />
     </ThemeProvider>
   )
 }
